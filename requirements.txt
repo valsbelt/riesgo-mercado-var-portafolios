@@ -1,0 +1,6 @@
+numpy>=1.24
+pandas>=2.2
+scipy>=1.10
+matplotlib>=3.7
+jupyter>=1.0     # opcional: cuaderno interactivo
+# yfinance>=0.2  # opcional: solo para src/descargar_datos_reales.py
