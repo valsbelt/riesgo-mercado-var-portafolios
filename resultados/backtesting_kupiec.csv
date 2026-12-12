@@ -1,0 +1,5 @@
+modelo,observaciones,excepciones,esperadas,tasa_obs_%,LR_kupiec,p_valor,decision_5%
+VaR95_hist,1314,74,65.7,5.6317,1.0623,0.3027,No se rechaza
+VaR99_hist,1314,24,13.1,1.8265,7.2858,0.007,Se rechaza
+VaR95_normal,1314,63,65.7,4.7945,0.1183,0.7308,No se rechaza
+VaR99_normal,1314,28,13.1,2.1309,12.8168,0.0003,Se rechaza
